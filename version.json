@@ -1,18 +1,18 @@
 {
   "app": "MediaOneShopAdmin",
-  "version": "4.2.0",
-  "tag": "v4.2.0",
-  "date": "2026-12-14",
+  "version": "4.3.0",
+  "tag": "v4.3.0",
+  "date": "2026-12-15",
   "signed": false,
-  "min_bot": "4.2.0",
-  "notes": "## MediaOneShop Admin 4.2.0\n\n**Mới**\n- 📺 Bán kênh YouTube bật kiếm tiền: tự đăng link kênh, tự định giá, xếp giá từ thấp đến cao, hiện đếm ngược khi có người đang giữ chỗ thanh toán.\n- 📣 Báo khách khi có hàng mới (giống tin bot nhà cung cấp, dùng giá bán của shop, có nút Mua ngay; khách tắt được).\n- 📥 Cập nhật từ Google Sheet: một nút thêm các kênh còn thiếu (chỉ lấy tên kênh, link, giá).\n- 🛡 Bảo hành kênh 0–7 ngày: khách có nút Yêu cầu bảo hành tới hết hạn; bot nhắc trước khi hết hạn.\n- 🛡 Dịch vụ kháng bản quyền: giá mỗi gậy và email nhận quyền chỉnh trong app (mặc định 3.500.000 đ / gậy, MRBANQUYEN01@GMAIL.COM).\n- 🎟 Mã giảm giá cho Kênh + Kháng BQ (phần trăm hoặc số tiền, hạn dùng, số lượt, mỗi khách 1 lần).\n- ⏰ Tự nhắc khách đã trả tiền mà chưa gửi email / chưa set quyền (sau 2 giờ và 24 giờ).\n- 📢 Phát tin cho khách đã từng mua.\n- 🚨 Báo Telegram khi bot không phản hồi quá 5 phút và khi bot chạy lại.\n- 💬 Mọi nút liên hệ / bảo hành dẫn tới admin @Vy1324 (đổi được trong tab Cài đặt).\n- Tab \"Kênh & Kháng BQ\": báo ngay ở khay khi khách thanh toán, gửi email, set quyền hoặc yêu cầu bảo hành; nút Xác nhận tiền, Nhận đơn, Hoàn tất, Hủy đơn.\n- ⬆ Nút \"Kiểm tra bản mới\": version.json có chữ ký Ed25519, bộ cài tải về được đối chiếu SHA-256 trước khi cài.\n- Sửa giao diện: hộp thông báo dễ đọc, ô tích rõ ràng, bảng đơn hàng không bị cắt số tiền.\n\n**Yêu cầu**\n- Bot MediaOne Shop 4.2.0 (đi kèm thư mục MediaOneShop-v2). Khởi động lại bot sau khi cập nhật.",
+  "min_bot": "4.3.0",
+  "notes": "## MediaOneShop Admin 4.3.0\n\n**Mới trong app**\n- 👥 Tab Khách hàng: tất cả khách của bot với ID Telegram, tên, lần hoạt động cuối, số dư ví, tiền đã nạp, số đơn, tiền đã chi, người giới thiệu và tiền thưởng giới thiệu.\n- Lọc khách theo: có tiền trong ví, hoạt động 7 ngày, đã mua hàng, có giới thiệu, tắt báo hoặc chặn bot. Có ô tìm theo ID, tên hoặc @username và nhiều cách sắp xếp.\n- Bấm vào một khách để xem lịch sử ví: nạp, thanh toán, chuyển dư, thưởng giới thiệu, admin điều chỉnh.\n- 👛 Nút Cộng / trừ ví ngay trong app. App hỏi lại trước khi làm, bot nhắn báo khách, bấm lặp không bị cộng trùng.\n- 🏦 Thẻ \"Tiền khách đang giữ trong ví\": tổng số dư ví của tất cả khách.\n- 📊 Báo cáo cuối ngày ngay trong app. Đúng 23:55 app tự hiện doanh thu, số đơn, tiền khách nạp ví, tiền trả bằng ví, thưởng giới thiệu, khách mới, khách hoạt động và tổng tiền trong ví. Nếu lúc đó app tắt thì lần mở sau app hiện báo cáo hôm qua. Xem được báo cáo ngày bất kỳ và chép báo cáo.\n\n**Mới trong bot (thư mục MediaOneShop-v2)**\n- 👛 Ví nạp tiền trước: khách nạp bằng QR, tối thiểu 10.000 đ; ví trả được cho sản phẩm, mua kênh và kháng bản quyền.\n- 🎁 Giới thiệu bạn bè: người giới thiệu được +100.000 đ vào ví mỗi khi admin bấm Hoàn tất một đơn kháng bản quyền của người được giới thiệu. Đơn hủy hoặc thất bại không được cộng.\n- 🔔 Báo tôi khi có hàng: khách bấm ở món đang hết, hàng về là bot nhắn riêng.\n- Khách chuyển thiếu: bot không duyệt đơn và báo khách liên hệ admin. Khách chuyển dư: bot duyệt đơn và cộng phần dư vào ví.\n- Bot nhớ tên Telegram và lần hoạt động cuối của khách để hiện ở tab Khách hàng.\n\n**Yêu cầu**\n- Bot MediaOne Shop 4.3.0 (đi kèm thư mục MediaOneShop-v2). Khởi động lại bot sau khi cập nhật.",
   "files": [
     {
-      "name": "MediaOneShopAdmin_Setup_4.2.0.exe",
-      "size": 37018295,
-      "sha256": "9fdc5c6a3ae301fb06b02f462f4c2b2a6ff4829d0326f5f8d8d75501adb35775",
-      "url": "https://github.com/MrOneAIHubx/MediaOneShopAdmin/releases/download/v4.2.0/MediaOneShopAdmin_Setup_4.2.0.exe"
+      "name": "MediaOneShopAdmin_Setup_4.3.0.exe",
+      "size": 37039462,
+      "sha256": "885c6e588b6174a9277b430b8241742cb3eef3cc67b8a8e321e10c66c07ce0fd",
+      "url": "https://github.com/MrOneAIHubx/MediaOneShopAdmin/releases/download/v4.3.0/MediaOneShopAdmin_Setup_4.3.0.exe"
     }
   ],
-  "signature": "67c6c71a9481b14c57176733e5488d1a1fe75092939088866c65f18c36ed8affa71ea8c88e8fcecbbe4e74861a4cddad7bf3bb02a5f23dd7ccd4cf85d434e80d"
+  "signature": "0ef45d3fbb3967bc4fc3b7c311aa5da0cd8ce81434f07e1726c9b9cfe102470c7aa4dacd9dbe9ce8f453bf9bb29918369c6229f825f2f7693f264b237b708502"
 }
