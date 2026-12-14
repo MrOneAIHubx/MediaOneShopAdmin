@@ -9,10 +9,10 @@
   "files": [
     {
       "name": "MediaOneShopAdmin_Setup_4.2.0.exe",
-      "size": 36999603,
-      "sha256": "b130255fd147c8bd75d9a9ae549ae07f08e5b47ab5f665e530168e33c65acba6",
+      "size": 36998423,
+      "sha256": "89a60c3eb25228e1327194ab50c33a74bc06081dfa552be6e3bf539c07df4370",
       "url": "https://github.com/MrOneAIHubx/MediaOneShopAdmin/releases/download/v4.2.0/MediaOneShopAdmin_Setup_4.2.0.exe"
     }
   ],
-  "signature": "1af0ed276807f0c70c770819e6b8596100b6344027be3fb6933cb8da3d515e01191aa3c464e1e10ab6999b82560551a768ff2b2d7f35d274b7681dce9ebaea08"
+  "signature": "a6dbd3e979d1e594ba1d2c0e15d266730093172db5f8b9734ef71cd13004bc01cf33a62d3ac25bd23cd5cefa483b22530d252f799581b6e315e9576ced024301"
 }
