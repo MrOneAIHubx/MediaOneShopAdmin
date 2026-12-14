@@ -1,0 +1,18 @@
+{
+  "app": "MediaOneShopAdmin",
+  "version": "4.2.0",
+  "tag": "v4.2.0",
+  "date": "2026-12-14",
+  "signed": false,
+  "min_bot": "4.2.0",
+  "notes": "## MediaOneShop Admin 4.2.0\n\n**Mới**\n- 📺 Bán kênh YouTube bật kiếm tiền: tự đăng link kênh, tự định giá từng kênh, ẩn / đánh dấu đã bán.\n- 🛡 Dịch vụ kháng bản quyền: giá mỗi gậy và email nhận quyền chỉnh được trong app (mặc định 3.500.000 đ / gậy, MRBANQUYEN01@GMAIL.COM).\n- Tab \"Kênh & Kháng BQ\": báo ngay ở khay khi khách thanh toán, gửi email hoặc set quyền; các nút Xác nhận tiền, Nhận đơn, Hoàn tất (gửi kèm tài khoản / mật khẩu kênh), Hủy đơn.\n- ⬆ Nút \"Kiểm tra bản mới\": tự kiểm tra khi mở app; version.json có chữ ký Ed25519, bộ cài tải về được đối chiếu SHA-256 trước khi cài.\n\n**Yêu cầu**\n- Bot MediaOne Shop 4.2.0 trở lên (khởi động lại bot sau khi cập nhật).",
+  "files": [
+    {
+      "name": "MediaOneShopAdmin_Setup_4.2.0.exe",
+      "size": 36999603,
+      "sha256": "b130255fd147c8bd75d9a9ae549ae07f08e5b47ab5f665e530168e33c65acba6",
+      "url": "https://github.com/MrOneAIHubx/MediaOneShopAdmin/releases/download/v4.2.0/MediaOneShopAdmin_Setup_4.2.0.exe"
+    }
+  ],
+  "signature": "1af0ed276807f0c70c770819e6b8596100b6344027be3fb6933cb8da3d515e01191aa3c464e1e10ab6999b82560551a768ff2b2d7f35d274b7681dce9ebaea08"
+}
