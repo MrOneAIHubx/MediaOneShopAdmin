@@ -5,14 +5,14 @@
   "date": "2026-12-14",
   "signed": false,
   "min_bot": "4.2.0",
-  "notes": "## MediaOneShop Admin 4.2.0\n\n**Mới**\n- 📺 Bán kênh YouTube bật kiếm tiền: tự đăng link kênh, tự định giá từng kênh, ẩn / đánh dấu đã bán.\n- 🛡 Dịch vụ kháng bản quyền: giá mỗi gậy và email nhận quyền chỉnh được trong app (mặc định 3.500.000 đ / gậy, MRBANQUYEN01@GMAIL.COM).\n- Tab \"Kênh & Kháng BQ\": báo ngay ở khay khi khách thanh toán, gửi email hoặc set quyền; các nút Xác nhận tiền, Nhận đơn, Hoàn tất (gửi kèm tài khoản / mật khẩu kênh), Hủy đơn.\n- ⬆ Nút \"Kiểm tra bản mới\": tự kiểm tra khi mở app; version.json có chữ ký Ed25519, bộ cài tải về được đối chiếu SHA-256 trước khi cài.\n\n**Yêu cầu**\n- Bot MediaOne Shop 4.2.0 trở lên (khởi động lại bot sau khi cập nhật).",
+  "notes": "## MediaOneShop Admin 4.2.0\n\n**Mới**\n- 📺 Bán kênh YouTube bật kiếm tiền: tự đăng link kênh, tự định giá, xếp giá từ thấp đến cao, hiện đếm ngược khi có người đang giữ chỗ thanh toán.\n- 📣 Báo khách khi có hàng mới (giống tin bot nhà cung cấp, dùng giá bán của shop, có nút Mua ngay; khách tắt được).\n- 📥 Cập nhật từ Google Sheet: một nút thêm các kênh còn thiếu (chỉ lấy tên kênh, link, giá).\n- 🛡 Bảo hành kênh 0–7 ngày: khách có nút Yêu cầu bảo hành tới hết hạn; bot nhắc trước khi hết hạn.\n- 🛡 Dịch vụ kháng bản quyền: giá mỗi gậy và email nhận quyền chỉnh trong app (mặc định 3.500.000 đ / gậy, MRBANQUYEN01@GMAIL.COM).\n- 🎟 Mã giảm giá cho Kênh + Kháng BQ (phần trăm hoặc số tiền, hạn dùng, số lượt, mỗi khách 1 lần).\n- ⏰ Tự nhắc khách đã trả tiền mà chưa gửi email / chưa set quyền (sau 2 giờ và 24 giờ).\n- 📢 Phát tin cho khách đã từng mua.\n- 🚨 Báo Telegram khi bot không phản hồi quá 5 phút và khi bot chạy lại.\n- 💬 Mọi nút liên hệ / bảo hành dẫn tới admin @Vy1324 (đổi được trong tab Cài đặt).\n- Tab \"Kênh & Kháng BQ\": báo ngay ở khay khi khách thanh toán, gửi email, set quyền hoặc yêu cầu bảo hành; nút Xác nhận tiền, Nhận đơn, Hoàn tất, Hủy đơn.\n- ⬆ Nút \"Kiểm tra bản mới\": version.json có chữ ký Ed25519, bộ cài tải về được đối chiếu SHA-256 trước khi cài.\n- Sửa giao diện: hộp thông báo dễ đọc, ô tích rõ ràng, bảng đơn hàng không bị cắt số tiền.\n\n**Yêu cầu**\n- Bot MediaOne Shop 4.2.0 (đi kèm thư mục MediaOneShop-v2). Khởi động lại bot sau khi cập nhật.",
   "files": [
     {
       "name": "MediaOneShopAdmin_Setup_4.2.0.exe",
-      "size": 36998423,
-      "sha256": "89a60c3eb25228e1327194ab50c33a74bc06081dfa552be6e3bf539c07df4370",
+      "size": 37018295,
+      "sha256": "9fdc5c6a3ae301fb06b02f462f4c2b2a6ff4829d0326f5f8d8d75501adb35775",
       "url": "https://github.com/MrOneAIHubx/MediaOneShopAdmin/releases/download/v4.2.0/MediaOneShopAdmin_Setup_4.2.0.exe"
     }
   ],
-  "signature": "a6dbd3e979d1e594ba1d2c0e15d266730093172db5f8b9734ef71cd13004bc01cf33a62d3ac25bd23cd5cefa483b22530d252f799581b6e315e9576ced024301"
+  "signature": "67c6c71a9481b14c57176733e5488d1a1fe75092939088866c65f18c36ed8affa71ea8c88e8fcecbbe4e74861a4cddad7bf3bb02a5f23dd7ccd4cf85d434e80d"
 }
